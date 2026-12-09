@@ -2,6 +2,8 @@
 
 ## Version 3.0.0 — initial limited release
 
+Archived release DOI: [10.5281/zenodo.25020452](https://doi.org/10.5281/zenodo.25020452).
+
 DSDS is a computational research framework for function-driven molecular device design. This initial distribution provides the independently testable static FRET design core, not the complete private research Studio.
 
 Included: static reporter scoring, bounded dye-position uncertainty, multiobjective placement, Pareto analysis, and evidence-gated inverse design using caller-supplied geometry and chemistry. No native simulation, experimental validation, or molecular ordering qualification is claimed.
