@@ -1,6 +1,6 @@
 # DNA Structural Device Studio (DSDS) — FRET design core
 
-## Version 3.0 initial limited release candidate
+## Version 3.0.0 — initial limited release
 
 DSDS is a computational research framework for function-driven molecular device design. This initial distribution provides the independently testable static FRET design core, not the complete private research Studio.
 
@@ -21,10 +21,10 @@ The synthetic example is not a published molecular device. For the inverse desig
 
 ## Scope and reproducibility
 
-The two numerical kernels are unchanged from the validated master. The private integrated research system separately passed 431 distinct targeted tests in consolidated workflows 122, 123 and 125; those results do not imply that this limited distribution contains all tested components.
+The two numerical kernels are unchanged from the validated master. The initial distribution passed seven independent standalone tests, including synthetic placement, inverse design, missing evidence and corrupted evidence controls. The broader research system was separately regression-tested; those results do not imply that this distribution contains all research components.
 
 Excluded from the initial release: full functional Studio interface, historical molecular registry, polycube assembly, hinge analysis, DNA/RNA native dynamics, Mango conversion, Colab notebooks, and archived research assets. These remain preserved in the private master, pending independent portability and rights qualification. No third-party scientific assets are bundled.
 
 Original software: MIT. Original documentation: CC BY 4.0. See LICENSE, DOCUMENTATION_LICENSE.md, THIRD_PARTY_NOTICES.md and CITATION.cff.
 
-Private candidate pending final owner authorization. Do not redistribute this staging archive before approval.
+Author: Thomas J. Heiman. This release is authorized under the licenses above.
